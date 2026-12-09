@@ -23,3 +23,7 @@ freehand -C path/to/repo -p "fix the failing test"   # headless; final reply on 
 
 - [Documentation index](docs/README.md)
 - [Agent instructions](AGENTS.md)
+
+## License
+
+Licensed under either of [Apache License, Version 2.0](LICENSE-APACHE) or [MIT license](LICENSE-MIT), at your option.

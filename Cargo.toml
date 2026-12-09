@@ -26,6 +26,7 @@ unwrap_used = "deny"
 name = "freehand"
 version = "0.1.0"
 description = "Minimal coding-agent runtime: one bash tool, one loop"
+license = "MIT OR Apache-2.0"
 edition.workspace = true
 
 [lints]
